@@ -146,18 +146,16 @@ msgstr ""
 "写：<link>s3://bucket/key</link>"
 
 #: s3backend.cpp:68
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Could not copy <link>%1</link> to <link>%2</link>"
+#, kde-format
 msgctxt "@info"
 msgid "Could not copy %1 to %2"
-msgstr "无法复制 <link>%1</link> 到 <link>%2</link>"
+msgstr "无法复制 %1 到 %2"
 
 #: s3backend.cpp:73
 #, kde-format
 msgctxt "@info"
 msgid "%1 changed while it was copied to %2."
-msgstr ""
+msgstr "%1 在被复制到 %2 的过程中已被更改。"
 
 #: s3backend.cpp:280 s3backend.cpp:289
 #, kde-kuit-format
@@ -197,10 +195,10 @@ msgstr "无法检索完整的文件列表。一些文件可能无法显示。"
 msgctxt "@item"
 msgid "and %1 more object"
 msgid_plural "and %1 more objects"
-msgstr[0] ""
+msgstr[0] "及其他 %1 个对象"
 
 #: s3backend.cpp:1532
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to delete %1 of %2 objects. Affected keys: %3"
-msgstr ""
+msgstr "删除 %2 个对象中的 %1 个失败。受影响的密钥：%3"
