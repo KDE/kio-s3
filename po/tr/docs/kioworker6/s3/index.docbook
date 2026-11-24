@@ -132,7 +132,7 @@
 ><para
 >S3 uyumlu hizmetin URL’si, örneğin, <userinput
 >https://s3.example.com</userinput
->. Öntanımlı Amazon S3 uç noktasını kullanmak için boş bırakın.</para
+>. Varsayılan Amazon S3 uç noktasını kullanmak için boş bırakın.</para
 ></listitem>
   </varlistentry>
   <varlistentry>
@@ -234,7 +234,7 @@ aws_secret_access_key = BULUT_ERİŞİMİ_ANAHTARINIZ
 >~/.aws/credentials</filename
 > dosyasındaki <literal
 >[default]</literal
-> bölümünü ve EC2 örnek rollerini içeren öntanımlı AWS kimlik bilgileri zincirini kullanır.</para>
+> bölümünü ve EC2 örnek rollerini içeren varsayılan AWS kimlik bilgileri zincirini kullanır.</para>
 
 <para
 >İsteğe bağlı olarak, <filename
@@ -287,7 +287,7 @@ region = auto
 ></term>
     <listitem
 ><para
->Öntanımlı AWS kimlik bilgileriyle kullanılabilen tüm kovaları listeler.</para
+>Varsayılan AWS kimlik bilgileriyle kullanılabilen tüm kovaları listeler.</para
 ></listitem>
   </varlistentry>
   <varlistentry>
