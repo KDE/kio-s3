@@ -113,14 +113,18 @@ Aws::S3::S3ClientConfiguration S3Backend::createClientConfiguration(const QStrin
     if (!profileName.isEmpty()) {
         KConfig kioConfig(QStringLiteral("kio_s3rc"), KConfig::SimpleConfig);
         KConfigGroup profileGroup = kioConfig.group(QStringLiteral("Profile-%1").arg(profileName));
+        const auto region = profileGroup.readEntry("Region", QString());
 
-        Aws::S3::S3ClientConfiguration config;
+        // Outside EC2 the SDK waits for the instance metadata service to time out
+        // when it looks up a region. The region of the profile replaces that one.
+        Aws::Client::ClientConfigurationInitValues initValues;
+        initValues.shouldDisableIMDS = !region.isEmpty();
+        Aws::S3::S3ClientConfiguration config(initValues);
         const auto endpointUrl = profileGroup.readEntry("EndpointUrl", QString());
         if (!endpointUrl.isEmpty()) {
             const QByteArray endpointUtf8 = endpointUrl.toUtf8();
             config.endpointOverride = Aws::String(endpointUtf8.constData(), endpointUtf8.size());
         }
-        const auto region = profileGroup.readEntry("Region", QString());
         if (!region.isEmpty()) {
             const QByteArray regionUtf8 = region.toUtf8();
             config.region = Aws::String(regionUtf8.constData(), regionUtf8.size());
