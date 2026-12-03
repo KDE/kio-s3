@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 86ff119b1606fcaa910d6b44fc14b611\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-01 19:31+0000\n"
 "PO-Revision-Date: 2023-01-15 14:16\n"
 "Last-Translator: Zmicier <zmicerturok@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -163,25 +163,25 @@ msgctxt "@info"
 msgid "%1 changed while it was copied to %2."
 msgstr ""
 
-#: s3backend.cpp:280 s3backend.cpp:289
+#: s3backend.cpp:284 s3backend.cpp:293
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not find S3 buckets, please check your AWS configuration."
 msgstr "Не ўдалося знайсці кантэйнеры S3, праверце канфігурацыю AWS."
 
-#: s3backend.cpp:767
+#: s3backend.cpp:771
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot copy between different S3 profiles. Copy the file locally first."
 msgstr ""
 
-#: s3backend.cpp:1161
+#: s3backend.cpp:1165
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot rename between different S3 profiles."
 msgstr ""
 
-#: s3backend.cpp:1301
+#: s3backend.cpp:1305
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -189,14 +189,14 @@ msgid ""
 "may still contain leftover files."
 msgstr ""
 
-#: s3backend.cpp:1365 s3backend.cpp:1430
+#: s3backend.cpp:1369 s3backend.cpp:1434
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Could not retrieve the complete file listing. Some files may not be shown."
 msgstr ""
 
-#: s3backend.cpp:1528
+#: s3backend.cpp:1532
 #, kde-format
 msgctxt "@item"
 msgid "and %1 more object"
@@ -206,7 +206,7 @@ msgstr[1] ""
 msgstr[2] ""
 msgstr[3] ""
 
-#: s3backend.cpp:1532
+#: s3backend.cpp:1536
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to delete %1 of %2 objects. Affected keys: %3"

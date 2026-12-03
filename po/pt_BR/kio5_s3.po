@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio-s3\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-01 19:31+0000\n"
 "PO-Revision-Date: 2026-11-05 07:36-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -160,14 +160,14 @@ msgctxt "@info"
 msgid "%1 changed while it was copied to %2."
 msgstr "%1 foi alterado enquanto era copiado para %2."
 
-#: s3backend.cpp:280 s3backend.cpp:289
+#: s3backend.cpp:284 s3backend.cpp:293
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not find S3 buckets, please check your AWS configuration."
 msgstr ""
 "Não foi possível encontrar buckets S3, verifique sua configuração do AWS."
 
-#: s3backend.cpp:767
+#: s3backend.cpp:771
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot copy between different S3 profiles. Copy the file locally first."
@@ -175,13 +175,13 @@ msgstr ""
 "Não é possível copiar entre diferentes perfis do S3. Primeiro, copie o "
 "arquivo localmente."
 
-#: s3backend.cpp:1161
+#: s3backend.cpp:1165
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot rename between different S3 profiles."
 msgstr "Não é possível renomear entre diferentes perfis do S3."
 
-#: s3backend.cpp:1301
+#: s3backend.cpp:1305
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -191,7 +191,7 @@ msgstr ""
 "Alguns arquivos de origem não puderam ser excluídos após a renomeação. A "
 "pasta renomeada ainda pode conter arquivos residuais."
 
-#: s3backend.cpp:1365 s3backend.cpp:1430
+#: s3backend.cpp:1369 s3backend.cpp:1434
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -200,7 +200,7 @@ msgstr ""
 "Não foi possível recuperar a lista completa de arquivos. Alguns arquivos "
 "podem não ser exibidos."
 
-#: s3backend.cpp:1528
+#: s3backend.cpp:1532
 #, kde-format
 msgctxt "@item"
 msgid "and %1 more object"
@@ -208,7 +208,7 @@ msgid_plural "and %1 more objects"
 msgstr[0] "e mais %1 objeto"
 msgstr[1] "e mais %1 objetos"
 
-#: s3backend.cpp:1532
+#: s3backend.cpp:1536
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to delete %1 of %2 objects. Affected keys: %3"

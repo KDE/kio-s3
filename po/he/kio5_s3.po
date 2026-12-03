@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio-s3\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-01 19:31+0000\n"
 "PO-Revision-Date: 2026-11-05 12:59+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -158,26 +158,26 @@ msgctxt "@info"
 msgid "%1 changed while it was copied to %2."
 msgstr "%1 השתנה במהלך העתקתו אל %2."
 
-#: s3backend.cpp:280 s3backend.cpp:289
+#: s3backend.cpp:284 s3backend.cpp:293
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not find S3 buckets, please check your AWS configuration."
 msgstr "לא ניתן למצוא דליים של S3, נא לבדוק שהגדרות ה־AWS שלך תקינות."
 
-#: s3backend.cpp:767
+#: s3backend.cpp:771
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot copy between different S3 profiles. Copy the file locally first."
 msgstr ""
 "לא ניתן להעתיק בין פרופילים שונים של S3. יש להעתיק את הקבצים מקומית תחילה."
 
-#: s3backend.cpp:1161
+#: s3backend.cpp:1165
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot rename between different S3 profiles."
 msgstr "לא ניתן לשנות שם בין פרופילים שונים של S3."
 
-#: s3backend.cpp:1301
+#: s3backend.cpp:1305
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -187,14 +187,14 @@ msgstr ""
 "את חלק מקובצי המקור לא ניתן למחוק לאחר שינוי שם. התיקייה ששמה השתנה עלולה "
 "עדיין להכיל קבצים שנותרו מאחור."
 
-#: s3backend.cpp:1365 s3backend.cpp:1430
+#: s3backend.cpp:1369 s3backend.cpp:1434
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Could not retrieve the complete file listing. Some files may not be shown."
 msgstr "לא ניתן למשוך את רשימת הקבצים המלאה. יכול להיות שיש קבצים שלא יופיעו."
 
-#: s3backend.cpp:1528
+#: s3backend.cpp:1532
 #, kde-format
 msgctxt "@item"
 msgid "and %1 more object"
@@ -204,7 +204,7 @@ msgstr[1] "ושני עצמים נוספים"
 msgstr[2] "ו־%1 עצמים נוספים"
 msgstr[3] "ו־%1 עצמים נוספים"
 
-#: s3backend.cpp:1532
+#: s3backend.cpp:1536
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to delete %1 of %2 objects. Affected keys: %3"

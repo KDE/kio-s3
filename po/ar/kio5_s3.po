@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio-s3\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-01 19:31+0000\n"
 "PO-Revision-Date: 2026-11-05 08:54+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -158,25 +158,25 @@ msgctxt "@info"
 msgid "%1 changed while it was copied to %2."
 msgstr "حدث تغيير في %1 أثناء نسخه إلى %2."
 
-#: s3backend.cpp:280 s3backend.cpp:289
+#: s3backend.cpp:284 s3backend.cpp:293
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not find S3 buckets, please check your AWS configuration."
 msgstr "لم يعثر على حاوية اس3، رجاء تأكد من ضبط AWS."
 
-#: s3backend.cpp:767
+#: s3backend.cpp:771
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot copy between different S3 profiles. Copy the file locally first."
 msgstr "لا يمكن النسخ بين ملفات تشكيلات S3 مختلفة. انسخ الملف محليًا أولًا."
 
-#: s3backend.cpp:1161
+#: s3backend.cpp:1165
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot rename between different S3 profiles."
 msgstr "لا يمكن إعادة التسمية بين ملفات تشكيلات S3 المختلفة."
 
-#: s3backend.cpp:1301
+#: s3backend.cpp:1305
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -186,14 +186,14 @@ msgstr ""
 "تعذر حذف بعض الملفات المصدرية بعد إعادة تسميتها. قد لا يزال المجلد المعاد "
 "تسميته يحتوي على ملفات متبقية."
 
-#: s3backend.cpp:1365 s3backend.cpp:1430
+#: s3backend.cpp:1369 s3backend.cpp:1434
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Could not retrieve the complete file listing. Some files may not be shown."
 msgstr "تعذر استرداد قائمة الملفات الكاملة. قد لا تظهر بعض الملفات."
 
-#: s3backend.cpp:1528
+#: s3backend.cpp:1532
 #, kde-format
 msgctxt "@item"
 msgid "and %1 more object"
@@ -205,7 +205,7 @@ msgstr[3] "و %1 كائنات إضافية"
 msgstr[4] "و %1 كائنًا إضافيًا"
 msgstr[5] "و %1 كائن إضافي"
 
-#: s3backend.cpp:1532
+#: s3backend.cpp:1536
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to delete %1 of %2 objects. Affected keys: %3"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio-s3\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-01 19:31+0000\n"
 "PO-Revision-Date: 2026-11-04 11:48+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -158,13 +158,13 @@ msgctxt "@info"
 msgid "%1 changed while it was copied to %2."
 msgstr "%1 is gewijzigd terwijl het werd gekopieerd naar %2."
 
-#: s3backend.cpp:280 s3backend.cpp:289
+#: s3backend.cpp:284 s3backend.cpp:293
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not find S3 buckets, please check your AWS configuration."
 msgstr "S3-buckets zijn niet gevonden, controleer uw AWS-configuratie."
 
-#: s3backend.cpp:767
+#: s3backend.cpp:771
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot copy between different S3 profiles. Copy the file locally first."
@@ -172,13 +172,13 @@ msgstr ""
 "Kan niet kopiëren tussen verschillende S3-profielen. Kopieer het bestand "
 "eerst lokaal."
 
-#: s3backend.cpp:1161
+#: s3backend.cpp:1165
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot rename between different S3 profiles."
 msgstr "Kan tussen verschillende S3-profielen niet hernoemen."
 
-#: s3backend.cpp:1301
+#: s3backend.cpp:1305
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -188,7 +188,7 @@ msgstr ""
 "Enige bronbestanden konden niet verwijderd worden na hernoemen. De hernoemde "
 "map kan nog steeds overgebleven bestanden bevatten."
 
-#: s3backend.cpp:1365 s3backend.cpp:1430
+#: s3backend.cpp:1369 s3backend.cpp:1434
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -197,7 +197,7 @@ msgstr ""
 "Kon de volledige lijstmet bestanden niet ophalen. Sommige bestanden kunnen "
 "niet getoond worden."
 
-#: s3backend.cpp:1528
+#: s3backend.cpp:1532
 #, kde-format
 msgctxt "@item"
 msgid "and %1 more object"
@@ -205,7 +205,7 @@ msgid_plural "and %1 more objects"
 msgstr[0] "en %1 object meer"
 msgstr[1] "en %1 objecten meer"
 
-#: s3backend.cpp:1532
+#: s3backend.cpp:1536
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Failed to delete %1 of %2 objects. Affected keys: %3"
