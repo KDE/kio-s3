@@ -1,0 +1,211 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kio5_s3\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-01 19:31+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kcm/ui/main.qml:25
+#, kde-format
+msgid "No S3 profiles configured"
+msgstr "Heç qanday S3 profili sozlanmagan"
+
+#: kcm/ui/main.qml:26
+#, kde-format
+msgid "Add a profile to connect to an S3-compatible storage backend"
+msgstr "S3-mos saqlovçi tizimga ulaniş uçun profil qöşing"
+
+#: kcm/ui/main.qml:30 kcm/ui/main.qml:37
+#, kde-format
+msgid "Add Profile…"
+msgstr "Profil qöşiş…"
+
+#: kcm/ui/main.qml:72
+#, kde-format
+msgid "Default AWS endpoint"
+msgstr "Standart AWS oxirgi nuqtasi"
+
+#: kcm/ui/main.qml:89
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: kcm/ui/main.qml:94 kcm/ui/main.qml:242
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: kcm/ui/main.qml:105
+#, kde-format
+msgid "Add S3 Profile"
+msgstr "S3 profilini qöşiş"
+
+#: kcm/ui/main.qml:105
+#, kde-format
+msgid "Edit S3 Profile"
+msgstr "S3 profilini tahrirlaş"
+
+#: kcm/ui/main.qml:116
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#: kcm/ui/main.qml:116
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: kcm/ui/main.qml:147
+#, kde-format
+msgid "Name:"
+msgstr "Nomi:"
+
+#: kcm/ui/main.qml:148
+#, kde-format
+msgid "e.g., My S3 Storage"
+msgstr "masalan, Mening S3 saqlovçim"
+
+#: kcm/ui/main.qml:155
+#, kde-format
+msgid "Endpoint URL:"
+msgstr "Oxirgi nuqta URL manzili:"
+
+#: kcm/ui/main.qml:156
+#, kde-format
+msgid "e.g., https://s3.example.com"
+msgstr "masalan, https://s3.example.com"
+
+#: kcm/ui/main.qml:164
+#, kde-format
+msgid "Region:"
+msgstr "Hudud:"
+
+#: kcm/ui/main.qml:165
+#, kde-format
+msgid "e.g., us-east-1, auto"
+msgstr "masalan, us-east-1, auto"
+
+#: kcm/ui/main.qml:171
+#, kde-format
+msgctxt "@title:group"
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#: kcm/ui/main.qml:180
+#, kde-format
+msgid "AWS Profile:"
+msgstr "AWS profili:"
+
+#: kcm/ui/main.qml:181
+#, kde-format
+msgid "Profile from ~/.aws/credentials"
+msgstr "~/.aws/credentials faylidagi profil"
+
+#: kcm/ui/main.qml:187
+#, kde-format
+msgctxt "@title:group"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#. i18n("Addressing:")
+#: kcm/ui/main.qml:199
+#, kde-format
+msgid "Use path-style S3 URLs"
+msgstr "Yöl uslubidagi S3 URL manzillaridan foydalaniş"
+
+#: kcm/ui/main.qml:235
+#, kde-format
+msgid "Delete Profile"
+msgstr "Profilni öçiriş"
+
+#: kcm/ui/main.qml:236
+#, kde-format
+msgid "Are you sure you want to delete the profile \"%1\"?"
+msgstr "Haqiqatan ham \"%1\" profilini öçirmoqçimisiz?"
+
+#: s3backend.cpp:60
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Invalid S3 URI, bucket name is missing from the host.<nl/>A valid S3 URI "
+"must be written in the form: <link>s3://bucket/key</link>"
+msgstr ""
+"Notöğri S3 URI, xostda paqir (bucket) nomi yöq.<nl/>Töğri S3 URI quyidagi "
+"körinişda yozilişi kerak: <link>s3://bucket/key</link>"
+
+#: s3backend.cpp:68
+#, kde-format
+msgctxt "@info"
+msgid "Could not copy %1 to %2"
+msgstr "%1 ni %2 ga nusxalab bölmadi"
+
+#: s3backend.cpp:73
+#, kde-format
+msgctxt "@info"
+msgid "%1 changed while it was copied to %2."
+msgstr "%1 ni %2 ga nusxalaş jarayonida u özgartirildi."
+
+#: s3backend.cpp:284 s3backend.cpp:293
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not find S3 buckets, please check your AWS configuration."
+msgstr ""
+"S3 paqirlari (buckets) topilmadi, iltimos, AWS konfiguratsiyangizni "
+"tekşiring."
+
+#: s3backend.cpp:771
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot copy between different S3 profiles. Copy the file locally first."
+msgstr ""
+"Turli S3 profillari orasida nusxalab bölmaydi. Avval faylni mahalliy "
+"xotiraga nusxalang."
+
+#: s3backend.cpp:1165
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot rename between different S3 profiles."
+msgstr "Turli S3 profillari orasida qayta nomlab bölmaydi."
+
+#: s3backend.cpp:1305
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Some source files could not be deleted after renaming. The renamed folder "
+"may still contain leftover files."
+msgstr ""
+"Qayta nomlangandan söng baʼzi manba fayllarini öçirib bölmadi. Qayta "
+"nomlangan jildda hali ham qoldiq fayllar bölişi mumkin."
+
+#: s3backend.cpp:1369 s3backend.cpp:1434
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Could not retrieve the complete file listing. Some files may not be shown."
+msgstr ""
+"Töliq fayllar röyxatini olib bölmadi. Baʼzi fayllar körsatilmasligi mumkin."
+
+#: s3backend.cpp:1532
+#, kde-format
+msgctxt "@item"
+msgid "and %1 more object"
+msgid_plural "and %1 more objects"
+msgstr[0] "va yana %1 ta obyekt"
+msgstr[1] "va yana %1 ta obyekt"
+
+#: s3backend.cpp:1536
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Failed to delete %1 of %2 objects. Affected keys: %3"
+msgstr "%2 ta obyektdan %1 tasini öçirib bölmadi. Taʼsirlangan kalitlar: %3"
