@@ -45,6 +45,7 @@
   <name xml:lang="sv">KIO S3</name>
   <name xml:lang="tr">KIO S3</name>
   <name xml:lang="uk">KIO S3</name>
+  <name xml:lang="uz">KIO S3</name>
   <name xml:lang="zh-CN">KIO S3</name>
   <name xml:lang="zh-TW">KIO S3</name>
   <summary>Amazon S3 integration with KDE Plasma and KDE applications</summary>
@@ -82,6 +83,7 @@
   <summary xml:lang="tr">KDE Plasma ve KDE uygulamaları ile Amazon S3 tümleştirmesi</summary>
   <summary xml:lang="ug">KDE Plasma ۋە KDE پىروگراممىسىنىڭ Amazon S3 بىلەن توپلاشتۇرۇلۇشى</summary>
   <summary xml:lang="uk">Інтеграція Amazon S3 із Плазмою KDE та програмами KDE</summary>
+  <summary xml:lang="uz">Amazon S3ʼning KDE Plasma va KDE ilovalari bilan integratsiyasi</summary>
   <summary xml:lang="zh-CN">KDE Plasma 和 KDE 应用的 Amazon S3 集成插件</summary>
   <summary xml:lang="zh-TW">適用於 KDE Plasma 和 KDE 應用程式的 Amazon S3 整合</summary>
   <description>
@@ -119,6 +121,7 @@
     <p xml:lang="sv">KIO S3 gör det möjligt för program som känner till KIO (såsom Dolphin, Kate eller Gwenview) att komma åt och redigera Amazon S3 spannar och objekt.</p>
     <p xml:lang="tr">KIO S3, KIO etkin uygulamalarda (Dolphin, Kate veya Gwenview gibi) Amazon S3 kovalarına ve nesnelerine erişim ve düzenleme olanağı verir.</p>
     <p xml:lang="uk">KIO S3 надає змогу програмам, які використовують KIO (зокрема Dolphin, Kate та Gwenview) отримувати доступ до кошиків та об'єктів Amazon S3 та редагувати дані у них.</p>
+    <p xml:lang="uz">KIO S3 KIO bilan işlovçi ilovalarga (masalan, Dolphin, Kate yoki Gwenview) Amazon S3 paqirlari va obyektlariga kiriş hamda ularni tahrirlaş imkonini beradi.</p>
     <p xml:lang="zh-CN">KIO S3 可以让能识别 KIO 的应用程序 (例如 Dolphin、Kate 或 Gwenview) 访问并编辑 Amazon S3 的存储桶和对象。</p>
     <p xml:lang="zh-TW">KIO S3 讓支援 KIO 的應用程式（例如 Dolphin、Kate 或 Gwenview）存取或編輯 Amazon S3 儲存貯體和物件。</p>
   </description>
@@ -162,6 +165,7 @@
       <caption xml:lang="sv">Dolphin showing som visar en bild uppladdad till en Amazon S3 spann.</caption>
       <caption xml:lang="tr">Dolphin, bir Amazon S3 kovasına yüklenmiş bir resmi gösterirken.</caption>
       <caption xml:lang="uk">Знімок вікна Dolphin із вивантаженням даних до кошика Amazon S3.</caption>
+      <caption xml:lang="uz">Amazon S3 paqiriga yuklangan rasmni körsatayotgan Dolphin.</caption>
       <caption xml:lang="zh-CN">Dolphin 正在显示一张已经上传到 Amazon S3 存储桶的图像。</caption>
       <caption xml:lang="zh-TW">正在顯示已上傳到某 Amazon S3 儲存貯體上的圖片的 Dolphin</caption>
       <image type="source" width="1494" height="825">https://cdn.kde.org/screenshots/kio-s3/kio-s3.png</image>
@@ -195,6 +199,7 @@
         <p xml:lang="sv">Utgåvan förbättrar hanteringen av stora filer. Förbättrar klumpbeteendet för flerdelade uppladdningar och strömmande nerladdade filer istället för att buffra dem i minnet.</p>
         <p xml:lang="tr">Bu sürüm, büyük dosyaların işlenmesini iyileştiriyor. Çok parçalı yüklemeler için parçalama davranışını geliştiriyor ve indirilen dosyaları bellekte arabelleklemek yerine akış halinde işliyor.</p>
         <p xml:lang="uk">У цьому випуску покращено обробку великих файлів. Покращено поведінку фрагментації для вивантаження даних частинами та потокової передачі отримуваних файлів замість їхньої буферизації у пам'яті.</p>
+        <p xml:lang="uz">Uşbu reliz katta fayllar bilan işlaşni yaxşilaydi: köp qismli yuklaşlar uçun bölaklaşni takomillaştiradi va yuklab olingan fayllarni xotirada buferlaş örniga oqimli uzatadi.</p>
         <p xml:lang="zh-CN">此次发布改进了大文件的处理方式。优化了多部分上传的分块行为，并对下载的文件进行流式传输，而非将其缓存在内存中。</p>
         <p xml:lang="zh-TW">這個版本改善了大檔案的處理、多部分上傳的分段行為，並且採用串流方式下載檔案而非將完整檔案暫存於記憶體。</p>
       </description>
@@ -226,6 +231,7 @@
         <p xml:lang="sv">Liten felrättning för att åtgärda namnbyte av S3-profiler och implementera mkdir-operationer på ett mer standardiserat sätt.</p>
         <p xml:lang="tr">S3 profillerini yeniden adlandırmayı onaran ve mkdir işlemlerini daha standart bir şekilde işleyen ufak bir hata düzeltme sürümüdür.</p>
         <p xml:lang="uk">Випуск з виправленнями невеличких вад із перейменуванням профілів S3 та реалізацією дій mkdir у конвенційніший спосіб.</p>
+        <p xml:lang="uz">S3 profillarini qayta nomlaşdagi xatoni tuzatiş va mkdir amallarini standartroq tarzda amalga oşirişga qaratilgan kiçik tuzatiş relizi.</p>
         <p xml:lang="zh-CN">这是一个小的修复版本，用于修复 S3 配置文件重命名的问题，并以更标准的方式实现 mkdir 操作。</p>
         <p xml:lang="zh-TW">錯誤修正版本，修正 S3 設定檔的重新命名；用更標準的方式實作目錄建立 (mkdir) 操作。</p>
       </description>
@@ -256,6 +262,7 @@
         <p xml:lang="sv">Originalutgåva av kio-s3, som ger åtkomst till S3 i Dolphin och andra KDE-program.</p>
         <p xml:lang="tr">kio-s3’ün ilk sürümü. Dolphin’de ve diğer KDE uygulamalarında S3’e kolay erişim sağlar.</p>
         <p xml:lang="uk">Початковий випуск kio-s3, у якому реалізовано надання доступу до S3 у Dolphin та інших програмах KDE.</p>
+        <p xml:lang="uz">Dolphin va boşqa KDE ilovalarida S3ʼga kirişni taʼminlovçi kio-s3ʼning dastlabki relizi.</p>
         <p xml:lang="zh-CN">Kio-s3 的首个正式版本，它为 Dolphin 和其他 KDE 应用程序提供了对 S3 的访问。</p>
         <p xml:lang="zh-TW">kio-s3 初始版本，為 Dolphin 及其他 KDE 應用程式提供 S3 的存取。</p>
       </description>
