@@ -83,7 +83,7 @@
   <summary xml:lang="tr">KDE Plasma ve KDE uygulamaları ile Amazon S3 tümleştirmesi</summary>
   <summary xml:lang="ug">KDE Plasma ۋە KDE پىروگراممىسىنىڭ Amazon S3 بىلەن توپلاشتۇرۇلۇشى</summary>
   <summary xml:lang="uk">Інтеграція Amazon S3 із Плазмою KDE та програмами KDE</summary>
-  <summary xml:lang="uz">Amazon S3ʼning KDE Plasma va KDE ilovalari bilan integratsiyasi</summary>
+  <summary xml:lang="uz">Amazon S3ning KDE Plasma va KDE ilovalari bilan integratsiyasi</summary>
   <summary xml:lang="zh-CN">KDE Plasma 和 KDE 应用的 Amazon S3 集成插件</summary>
   <summary xml:lang="zh-TW">適用於 KDE Plasma 和 KDE 應用程式的 Amazon S3 整合</summary>
   <description>
@@ -265,7 +265,7 @@
         <p xml:lang="sv">Originalutgåva av kio-s3, som ger åtkomst till S3 i Dolphin och andra KDE-program.</p>
         <p xml:lang="tr">kio-s3’ün ilk sürümü. Dolphin’de ve diğer KDE uygulamalarında S3’e kolay erişim sağlar.</p>
         <p xml:lang="uk">Початковий випуск kio-s3, у якому реалізовано надання доступу до S3 у Dolphin та інших програмах KDE.</p>
-        <p xml:lang="uz">Dolphin va boşqa KDE ilovalarida S3ʼga kirişni taʼminlovçi kio-s3ʼning dastlabki relizi.</p>
+        <p xml:lang="uz">Dolphin va boşqa KDE ilovalarida S3ga kirişni taʼminlovçi kio-s3ning dastlabki relizi.</p>
         <p xml:lang="zh-CN">Kio-s3 的首个正式版本，它为 Dolphin 和其他 KDE 应用程序提供了对 S3 的访问。</p>
         <p xml:lang="zh-TW">kio-s3 初始版本，為 Dolphin 及其他 KDE 應用程式提供 S3 的存取。</p>
       </description>
