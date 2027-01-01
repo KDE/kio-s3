@@ -255,11 +255,11 @@ region = auto
 >~/.aws/config</filename
 > dosyasında, adlandırılmış profiller <literal
 >profile</literal
-> önekini kullanır (örneğin, <literal
+> ön ekini kullanır (örneğin, <literal
 >[profile bulutum]</literal
 >); ancak <filename
 >~/.aws/credentials</filename
-> dosyasında önek kullanılmaz (örneğin, <literal
+> dosyasında ön ek kullanılmaz (örneğin, <literal
 >[mycloud]</literal
 >). Bu, AWS SDK’sının (yazılım geliştirme kitinin) bir kuralıdır.</para
 ></note>
